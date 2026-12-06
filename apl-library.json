@@ -1,0 +1,20 @@
+{
+  "name": "shapely_polyskel",
+  "package": "shapely-polyskel",
+  "version": "1.0.0",
+  "title": "مكتبة shapely_polyskel — مكتبة shapely_polyskel للغة APL للغة APL",
+  "description": "مكتبة shapely_polyskel للغة APL. كلمات عربية للغة APL تلف حزمة shapely_polyskel.",
+  "entry": "shapely_polyskel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shapely-polyskel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shapely_polyskel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shapely_polyskel"
+}
